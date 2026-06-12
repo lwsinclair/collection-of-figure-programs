@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_bar_chart_template",
+  "source_file": "bar_chart_proc_template.sas",
+  "source_blob_sha": "a25b66f2079bf8c8df426ba98073feda94ffff9a",
+  "source_commit": "2478f733c083b82a27a455ef9f8fa5fe99ce92ca",
+  "tier": "real_data",
+  "notes": "Self-contained: reads sashelp.class. Defines a PROC TEMPLATE statgraph (barchart of height by name + textplot rows for sex/age) and renders it with PROC SGRENDER. Shipped verbatim, no edits."
+}

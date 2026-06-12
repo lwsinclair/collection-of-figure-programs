@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-06-12T13:33:08Z",
+  "_captured_run_id": "r_019ebc0900f876a38066af1d14c96a20",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "PROC SGPLOT data=aa",
+    "Wrote aa (14 rows"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": []}
+}

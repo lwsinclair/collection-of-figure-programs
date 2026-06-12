@@ -1,0 +1,72 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA adtr_mock
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote adtr_mock (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adtr_mock
+
+
+NOTE: Read 10 rows from adtr_mock.
+NOTE: Wrote adtr_mock (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adtr
+
+
+NOTE: Read 10 rows from adtr_mock.
+NOTE: Wrote adtr (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=adtr
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 10 rows from adtr.
+NOTE: Wrote adtr (10 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA adtr
+
+
+NOTE: Read 10 rows from adtr.
+NOTE: Wrote adtr (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=adtr
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 10 rows from adtr.
+NOTE: Wrote Waterfall (10 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA Waterfall
+
+
+NOTE: Read 10 rows from Waterfall.
+NOTE: Wrote Waterfall (10 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+WARNING: Unrecognized statement in PROC SGPLOT: Ident("Footnote2"), skipping.
+WARNING: Unrecognized statement in PROC SGPLOT: Ident("footnote3"), skipping.
+WARNING: Unrecognized statement in PROC SGPLOT: Ident("footnote4"), skipping.
+WARNING: Unrecognized statement in PROC SGPLOT: Ident("footnote5"), skipping.
+NOTE: Option ORIENTATION changed to LANDSCAPE.
+NOTE: GOPTIONS reset to defaults (RESET=GOPTIONS).
+NOTE: GOPTIONS DEVICE=SASEMF.
+NOTE: ODS Graphics settings reset to defaults.
+NOTE: ODS Graphics image-name index reset.
+NOTE: ODS Graphics is ON (width=850px, height=550px, format=SVG).
+NOTE: PROC SGPLOT data=Waterfall
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: ODS RTF: wrote report to /tmp/work/waterfall.rtf.
+

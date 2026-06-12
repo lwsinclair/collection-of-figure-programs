@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_spider",
+  "source_file": "spider.sas",
+  "source_blob_sha": "d189301ec8e1173a107ea0ac01cdb74d917b89b0",
+  "source_commit": "2478f733c083b82a27a455ef9f8fa5fe99ce92ca",
+  "tier": "mock_data",
+  "notes": "Spider plot of percent change in sum of diameters by subject over time. Data prep (baseline=0, week=ady/7, dose label) and PROC SGPLOT (series x=week y=pchg grouped by subject with reference lines and a line-color keylegend) are from spider.sas verbatim. Substitutions: external libname adam.adtr -> 14-row inline mock; ODS RTF fileref/path -> relative literal; title/footnote decorations collapsed to plain text."
+}

@@ -1,0 +1,49 @@
+    The LIFETEST Procedure    
+
+                             N
+--------------------  --------
+Total                       10
+Event                        5
+Censored                     5
+Median Survival Time   11.0000
+
+     Stratum: grp = grp1      
+
+                             N
+--------------------  --------
+Total                        5
+Event                        2
+Censored                     3
+Median Survival Time   21.0000
+
+               Product-Limit Survival Estimates                
+
+    Time  Survival  Std Error  Number at Risk  Number of Events
+--------  --------  ---------  --------------  ----------------
+  5.0000    0.8000     0.1789               5                 1
+ 21.0000    0.0000     0.0000               1                 1
+
+     Stratum: grp = grp2      
+
+                             N
+--------------------  --------
+Total                        5
+Event                        3
+Censored                     2
+Median Survival Time   13.0000
+
+               Product-Limit Survival Estimates                
+
+    Time  Survival  Std Error  Number at Risk  Number of Events
+--------  --------  ---------  --------------  ----------------
+  6.0000    0.8000     0.1789               5                 1
+  8.0000    0.6000     0.2191               4                 1
+ 13.0000    0.3000     0.2387               2                 1
+
+         Test of Equality over Strata          
+
+Test      Chi-Square        DF  Pr > Chi-Square
+--------  ----------  --------  ---------------
+log-rank      0.7684         1           0.3807
+
+

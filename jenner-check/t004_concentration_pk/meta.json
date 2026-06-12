@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_concentration_pk",
+  "source_file": "concentration.sas",
+  "source_blob_sha": "16cc4595b1fe5ab8007dbad1f698f4a5001b3428",
+  "source_commit": "2478f733c083b82a27a455ef9f8fa5fe99ce92ca",
+  "tier": "mock_data",
+  "notes": "Mean (SD) plasma concentration vs time PK figure. PROC MEANS (nway, class dose/visit/timepoint, mean/std/stderr), the lower/upper SD-band DATA step, and the %doit macro that draws one SGPLOT per visit (scatter with yerrorupper + grouped series) are from concentration.sas verbatim. Substitutions: external libname adam.adpc -> 14-row inline mock; hardcoded RTF paths -> a single relative ODS RTF destination; an exploratory PROC SQL terminated with quit; title decorations collapsed to plain text."
+}

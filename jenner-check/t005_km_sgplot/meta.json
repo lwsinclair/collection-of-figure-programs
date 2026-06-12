@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_km_sgplot",
+  "source_file": "km_method1_proc_sgplot.sas",
+  "source_blob_sha": "31c7f362baa30ad91d30255c2e1e5b9b7da22fe6",
+  "source_commit": "2478f733c083b82a27a455ef9f8fa5fe99ce92ca",
+  "tier": "real_data",
+  "notes": "Kaplan-Meier survival figure built from PROC LIFETEST ODS OUTPUT. Uses the script's own inline 10-subject two-arm dataset. PROC LIFETEST (time aval*cnsr(1), strata grp, plots=survival with at-risk), the quartile median/CI symput logic, the attrmap, and the final PROC SGPLOT step plot with censor markers and a median-CI inset are from km_method1_proc_sgplot.sas verbatim. Edits: added a RUN; to close the inline DATA step before the ODS statement and removed one inline star-comment after the TIME statement so the step parses; title decorations left as authored."
+}

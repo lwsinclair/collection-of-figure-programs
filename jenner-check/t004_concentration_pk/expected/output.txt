@@ -1,0 +1,10 @@
+avisitn          avisit  atptn  atpt
+-------  --------------  -----  ----
+10101.0   Cycle 1 day 1    1.0    1H
+10101.0   Cycle 1 day 1    2.0    2H
+10101.0   Cycle 1 day 1    4.0    4H
+10101.0   Cycle 1 day 1    8.0    8H
+10128.0  Cycle 1 day 28    1.0    1H
+10128.0  Cycle 1 day 28    2.0    2H
+10128.0  Cycle 1 day 28    4.0    4H
+

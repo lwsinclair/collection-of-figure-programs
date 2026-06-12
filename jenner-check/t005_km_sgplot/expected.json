@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-12T13:37:46Z",
+  "_captured_run_id": "r_019ebc0d095b71238100f89a6746fa18",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "PROC LIFETEST completed.",
+    "ODS OUTPUT: SURVIVALPLOT -> SurvivalPlot",
+    "PROC SGPLOT data=survivalplot"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": []}
+}

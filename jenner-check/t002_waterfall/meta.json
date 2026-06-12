@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_waterfall",
+  "source_file": "waterfall.sas",
+  "source_blob_sha": "47e34a7f33f5f6c841a4673d431795d30aaa3911",
+  "source_commit": "2478f733c083b82a27a455ef9f8fa5fe99ce92ca",
+  "tier": "mock_data",
+  "notes": "Waterfall plot of best percent change in sum of diameters. The figure logic (sort by descending pchg, last-per-subject, position numbering, PROC SGPLOT VBAR with group/cluster and reference lines) is from waterfall.sas verbatim. Substitutions: external libname adam.adtr -> a 10-row inline mock (adtr_mock) with the columns the program reads; hardcoded RTF path -> relative; classic title/footnote option decorations collapsed to plain text."
+}
